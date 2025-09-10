@@ -1,0 +1,6 @@
+name = str(input())
+salary = float(input())
+sell = float(input())
+per = ((sell*15)/100)
+total = (salary+per)
+print("TOTAL = R$ %.2f" %total)
